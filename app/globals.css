@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.font-display { font-family: var(--font-fraunces), serif; }
+
+.gradient-rose {
+  background: linear-gradient(135deg, #C45C6A 0%, #D4A574 50%, #C45C6A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(61, 36, 40, 0.5);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(196, 92, 106, 0.2);
+}
+
+.glow-rose {
+  box-shadow: 0 0 40px rgba(196, 92, 106, 0.25);
+}
