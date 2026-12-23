@@ -5,6 +5,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-fraunces' });
 
 export const metadata = {
+  icons: { icon: '/logo.svg' },
   title: 'MAMA SALAMA — Women-Led Safety',
   description: 'Safe spaces, female security professionals, and AI-powered protection designed by women, for women across East Africa and beyond.',
 };
