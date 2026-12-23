@@ -44,7 +44,7 @@ export default function Home() {
       <nav className="fixed top-0 w-full z-50 glass border-b border-mama-rose/10">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-mama-rose rounded-full flex items-center justify-center font-bold text-white text-lg">M</div>
+            <img src="/logo.svg" alt="MAMA SALAMA" className="w-10 h-10 rounded-full" />
             <span className="text-2xl font-display font-bold tracking-tight">MAMA SALAMA</span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm">
@@ -115,6 +115,17 @@ export default function Home() {
               )}
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-6">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl font-display font-bold mb-6">Discreet by Design</h2>
+          <p className="text-gray-400 text-lg leading-relaxed">
+            Protection that does not draw attention. Teams respond quietly. Alerts stay private. 
+            Coordination happens through trusted channels with police and licensed partners. 
+            No public spectacle. No unnecessary visibility. Just safety that respects dignity.
+          </p>
         </div>
       </section>
 
